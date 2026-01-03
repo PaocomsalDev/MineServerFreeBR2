@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+    "identifier": "server:iron_horse_armor"
+    },
+
+    
+    "tags": [ "crafting_table" ],
+    "pattern": [
+      "  M",
+      "MSM",
+      "M M"
+    ],
+    "key": {
+      "M": {
+        "item": "minecraft:iron_ingot"
+      },
+      "S": {
+        "item": "minecraft:saddle"
+      }
+    },
+	"unlock": [
+      {
+        "item": "minecraft:saddle"
+      }
+    ],
+    "result": {
+      "item": "minecraft:iron_horse_armor",
+      "count":1
+    }
+  }
+}

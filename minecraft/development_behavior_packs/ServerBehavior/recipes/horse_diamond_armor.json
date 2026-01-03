@@ -1,0 +1,33 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+    "identifier": "server:diamond_horse_armor"
+    },
+
+    
+    "tags": [ "crafting_table" ],
+    "pattern": [
+      "  M",
+      "MSM",
+      "M M"
+    ],
+    "key": {
+      "M": {
+        "item": "minecraft:diamond"
+      },
+      "S": {
+        "item": "minecraft:saddle"
+      }
+    },
+	"unlock": [
+      {
+        "item": "minecraft:saddle"
+      }
+    ],
+    "result": {
+      "item": "minecraft:diamond_horse_armor",
+      "count":1
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "resource_pack_name": "ServerTextures",
   "texture_data": {
-    "demo:goo": {
+    "server:boss_catalysty": {
       "textures": "textures/items/boss_catalyst"
     }
   }
